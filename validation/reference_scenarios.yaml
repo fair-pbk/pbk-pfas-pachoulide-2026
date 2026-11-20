@@ -1,0 +1,7 @@
+reference_scenarios:
+  - id: pfoa_oral_repeated
+    output_file: ./validation/outputs/reference/R/oral_repeated/pbk_pfoa_pachoulide_2026.csv
+    file_path: validation/R/pfoa_oral_repeated.R
+  - id: pfos_oral_repeated
+    output_file: ./validation/outputs/reference/R/oral_repeated/pbk_pfos_pachoulide_2026.csv
+    file_path: validation/R/pfos_oral_repeated.R
