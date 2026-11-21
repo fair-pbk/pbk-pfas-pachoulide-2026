@@ -4,7 +4,7 @@ model_instances:
   - id: pbk_pfas_pachoulide_2026
     label: SBML
     model_path: ./model/pbk_pfas_pachoulide_2026.sbml
-    param_file: './model/pbk_pfoa_pachoulide_2026.params.csv'
+    param_file: './parametrisations/pbk_pfoa_pachoulide_2026.params.csv'
     target_mappings:
       APlasma: APlasma
       CPlasma: [APlasma]
@@ -26,7 +26,7 @@ scenarios:
         interval: 1
     parameters:
       BW: 64.4
-    outputs:     
+    outputs:
       - id: AIntestine_lumen
         label: Amount in intestinal lumen
         output: AIntestine_lumen
@@ -95,6 +95,3 @@ scenarios:
           CPlasma: CP
           AAdipose: AA
           CAdipose: CA
-        
-        
-      
