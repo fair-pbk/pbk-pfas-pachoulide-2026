@@ -18,11 +18,6 @@
       </rdf:RDF>
     </annotation>
     <listOfUnitDefinitions>
-      <unitDefinition id="time_unit">
-        <listOfUnits>
-          <unit kind="second" exponent="1" scale="4" multiplier="8.64"/>
-        </listOfUnits>
-      </unitDefinition>
       <unitDefinition id="DAY">
         <listOfUnits>
           <unit kind="second" exponent="1" scale="4" multiplier="8.64"/>
@@ -31,11 +26,6 @@
       <unitDefinition id="day">
         <listOfUnits>
           <unit kind="second" exponent="1" scale="4" multiplier="8.64"/>
-        </listOfUnits>
-      </unitDefinition>
-      <unitDefinition id="substance">
-        <listOfUnits>
-          <unit kind="gram" exponent="1" scale="-6" multiplier="1"/>
         </listOfUnits>
       </unitDefinition>
       <unitDefinition id="MicroGM">
@@ -52,11 +42,6 @@
         <listOfUnits>
           <unit kind="gram" exponent="1" scale="-6" multiplier="1"/>
           <unit kind="gram" exponent="-1" scale="3" multiplier="1"/>
-        </listOfUnits>
-      </unitDefinition>
-      <unitDefinition id="volume">
-        <listOfUnits>
-          <unit kind="litre" exponent="1" scale="0" multiplier="1"/>
         </listOfUnits>
       </unitDefinition>
       <unitDefinition id="L">
