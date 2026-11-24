@@ -1,0 +1,81 @@
+digraph {
+	node [fontname=Arial]
+	size="7,4"
+	ratio=fill
+	subgraph cluster_Intestine_lumen {
+		color=black fillcolor=lightblue fontname=Arial href="#compartment-Intestine_lumen" label=Intestine_lumen shape=box style="filled,rounded"
+		AIntestine_lumen [label=AIntestine_lumen color=black fillcolor=gold href="#species-AIntestine_lumen" shape=box style="filled,rounded"]
+	}
+	subgraph cluster_Intestine_tissue {
+		color=black fillcolor=lightblue fontname=Arial href="#compartment-Intestine_tissue" label=Intestine_tissue shape=box style="filled,rounded"
+		AIntestine_tissue [label=AIntestine_tissue color=black fillcolor=gold href="#species-AIntestine_tissue" shape=box style="filled,rounded"]
+	}
+	subgraph cluster_Liver_extracellular {
+		color=black fillcolor=lightblue fontname=Arial href="#compartment-Liver_extracellular" label=Liver_extracellular shape=box style="filled,rounded"
+		ALiver_extracellular [label=ALiver_extracellular color=black fillcolor=gold href="#species-ALiver_extracellular" shape=box style="filled,rounded"]
+	}
+	subgraph cluster_Liver_intracellular {
+		color=black fillcolor=lightblue fontname=Arial href="#compartment-Liver_intracellular" label=Liver_intracellular shape=box style="filled,rounded"
+		ALiver_intracellular [label=ALiver_intracellular color=black fillcolor=gold href="#species-ALiver_intracellular" shape=box style="filled,rounded"]
+	}
+	subgraph cluster_Plasma {
+		color=black fillcolor=lightblue fontname=Arial href="#compartment-Plasma" label=Plasma shape=box style="filled,rounded"
+		APlasma [label=APlasma color=black fillcolor=gold href="#species-APlasma" shape=box style="filled,rounded"]
+	}
+	subgraph cluster_Kidney_proximal_tubule_tissue {
+		color=black fillcolor=lightblue fontname=Arial href="#compartment-Kidney_proximal_tubule_tissue" label=Kidney_proximal_tubule_tissue shape=box style="filled,rounded"
+		AKidney_proximal_tubule_tissue [label=AKidney_proximal_tubule_tissue color=black fillcolor=gold href="#species-AKidney_proximal_tubule_tissue" shape=box style="filled,rounded"]
+	}
+	subgraph cluster_Kidney_proximal_tubule_lumen {
+		color=black fillcolor=lightblue fontname=Arial href="#compartment-Kidney_proximal_tubule_lumen" label=Kidney_proximal_tubule_lumen shape=box style="filled,rounded"
+		AKidney_proximal_tubule_lumen [label=AKidney_proximal_tubule_lumen color=black fillcolor=gold href="#species-AKidney_proximal_tubule_lumen" shape=box style="filled,rounded"]
+	}
+	subgraph cluster_Kidney_rest_tissue {
+		color=black fillcolor=lightblue fontname=Arial href="#compartment-Kidney_rest_tissue" label=Kidney_rest_tissue shape=box style="filled,rounded"
+		AKidney_rest_tissue [label=AKidney_rest_tissue color=black fillcolor=gold href="#species-AKidney_rest_tissue" shape=box style="filled,rounded"]
+	}
+	subgraph cluster_Kidney_rest_lumen {
+		color=black fillcolor=lightblue fontname=Arial href="#compartment-Kidney_rest_lumen" label=Kidney_rest_lumen shape=box style="filled,rounded"
+		AKidney_rest_lumen [label=AKidney_rest_lumen color=black fillcolor=gold href="#species-AKidney_rest_lumen" shape=box style="filled,rounded"]
+	}
+	subgraph cluster_Adipose {
+		color=black fillcolor=lightblue fontname=Arial href="#compartment-Adipose" label=Adipose shape=box style="filled,rounded"
+		AAdipose [label=AAdipose color=black fillcolor=gold href="#species-AAdipose" shape=box style="filled,rounded"]
+	}
+	subgraph cluster_Rest {
+		color=black fillcolor=lightblue fontname=Arial href="#compartment-Rest" label=Rest shape=box style="filled,rounded"
+		ARest [label=ARest color=black fillcolor=gold href="#species-ARest" shape=box style="filled,rounded"]
+	}
+	subgraph cluster_Feces {
+		color=black fillcolor=lightblue fontname=Arial href="#compartment-Feces" label=Feces shape=box style="filled,rounded"
+		AFeces [label=AFeces color=black fillcolor=gold href="#species-AFeces" shape=box style="filled,rounded"]
+	}
+	subgraph cluster_Urine {
+		color=black fillcolor=lightblue fontname=Arial href="#compartment-Urine" label=Urine shape=box style="filled,rounded"
+		AUrine [label=AUrine color=black fillcolor=gold href="#species-AUrine" shape=box style="filled,rounded"]
+	}
+	subgraph cluster_Menstrual {
+		color=black fillcolor=lightblue fontname=Arial href="#compartment-Menstrual" label=Menstrual shape=box style="filled,rounded"
+		AMenstrual [label=AMenstrual color=black fillcolor=gold href="#species-AMenstrual" shape=box style="filled,rounded"]
+	}
+	AIntestine_lumen -> AIntestine_tissue
+	AIntestine_tissue -> ALiver_extracellular
+	ALiver_extracellular -> ALiver_intracellular
+	ALiver_intracellular -> AIntestine_lumen
+	ALiver_extracellular -> APlasma
+	APlasma -> ALiver_extracellular
+	APlasma -> AIntestine_tissue
+	APlasma -> AKidney_proximal_tubule_tissue
+	APlasma -> AAdipose
+	APlasma -> ARest
+	APlasma -> AKidney_proximal_tubule_lumen
+	AAdipose -> APlasma
+	ARest -> APlasma
+	AKidney_rest_tissue -> APlasma
+	AKidney_proximal_tubule_tissue -> AKidney_rest_tissue
+	AKidney_proximal_tubule_lumen -> AKidney_rest_lumen
+	AKidney_proximal_tubule_lumen -> AKidney_proximal_tubule_tissue
+	AIntestine_lumen -> AFeces
+	AKidney_rest_lumen -> AUrine
+	APlasma -> AMenstrual
+}
