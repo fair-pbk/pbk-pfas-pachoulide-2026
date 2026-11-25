@@ -1,5 +1,8 @@
 idModelInstance,Parameter,Value,Unit,Description,Reference
-pbk_pfoa_pachoulide_2026,BW,64.42,kg,body weight,
+pbk_pfoa_pachoulide_2026,AgeRef,30,yr,body weight,
+pbk_pfoa_pachoulide_2026,AgeInit,30,yr,body weight,
+pbk_pfoa_pachoulide_2026,BWRef,64.42,kg,body weight,
+pbk_pfoa_pachoulide_2026,BWBirth,3.68,kg,body weight,
 pbk_pfoa_pachoulide_2026,QC,5388.262,L/d,cardiac output,
 pbk_pfoa_pachoulide_2026,HCT,0.3645,UNITLESS,hematocrit,
 pbk_pfoa_pachoulide_2026,Vtotc,0.96,L/kg,Fraction of body weight that contributes to distribution,

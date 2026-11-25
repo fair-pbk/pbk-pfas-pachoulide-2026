@@ -25,7 +25,7 @@ scenarios:
         time: 0
         interval: 1
     parameters:
-      BW: 64.4
+      BWRef: 64.4
     outputs:
       - id: AIntestine_lumen
         label: Amount in intestinal lumen

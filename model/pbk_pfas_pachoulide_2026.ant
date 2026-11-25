@@ -1,3 +1,7 @@
+function f_BW(age, BW_birth)
+    BW_birth + 4.47*age - 0.093*age^2 + 0.00061*age^3
+end
+
 model pbk_pfas_pachoulide_2026()
 
   // Unit definitions:
@@ -23,7 +27,16 @@ model pbk_pfas_pachoulide_2026()
   unit MicroGM_PER_DAY = 1e-6 gram / 86400 second;
 
   // Parameter definitions
-  BW = 64.42       # body weight; kg
+  AgeRef = 30         # reference age [yr]
+  AgeInit = 30        # age at start of simulation [yr]
+  Age = AgeInit       # age during simulation [yr]
+  Age' = 1/365        # Age increase [yr/d]
+
+  BWRef = 64.42       # reference body weight [kg]
+  BWBirth = 3.68      # nominal body weight at birth (of population) [kg]
+  deltaBW := BWRef / f_BW(AgeRef, BWBirth)  # individual deviation of nominal BW [-]
+  BW := deltaBW * f_BW(Age, BWBirth)        # body weight during simulation [kg]
+
   QC = 5388.262    # cardiac output; L/d
   HCT = 0.3645      # hematocrit 
 

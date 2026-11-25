@@ -17,7 +17,59 @@
         </rdf:Description>
       </rdf:RDF>
     </annotation>
+    <listOfFunctionDefinitions>
+      <functionDefinition id="f_BW">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <lambda>
+            <bvar>
+              <ci> age </ci>
+            </bvar>
+            <bvar>
+              <ci> BW_birth </ci>
+            </bvar>
+            <apply>
+              <plus/>
+              <apply>
+                <minus/>
+                <apply>
+                  <plus/>
+                  <ci> BW_birth </ci>
+                  <apply>
+                    <times/>
+                    <cn> 4.47 </cn>
+                    <ci> age </ci>
+                  </apply>
+                </apply>
+                <apply>
+                  <times/>
+                  <cn> 0.093 </cn>
+                  <apply>
+                    <power/>
+                    <ci> age </ci>
+                    <cn type="integer"> 2 </cn>
+                  </apply>
+                </apply>
+              </apply>
+              <apply>
+                <times/>
+                <cn> 0.00061 </cn>
+                <apply>
+                  <power/>
+                  <ci> age </ci>
+                  <cn type="integer"> 3 </cn>
+                </apply>
+              </apply>
+            </apply>
+          </lambda>
+        </math>
+      </functionDefinition>
+    </listOfFunctionDefinitions>
     <listOfUnitDefinitions>
+      <unitDefinition id="time_unit">
+        <listOfUnits>
+          <unit kind="second" exponent="1" scale="4" multiplier="8.64"/>
+        </listOfUnits>
+      </unitDefinition>
       <unitDefinition id="DAY">
         <listOfUnits>
           <unit kind="second" exponent="1" scale="4" multiplier="8.64"/>
@@ -26,6 +78,11 @@
       <unitDefinition id="day">
         <listOfUnits>
           <unit kind="second" exponent="1" scale="4" multiplier="8.64"/>
+        </listOfUnits>
+      </unitDefinition>
+      <unitDefinition id="substance">
+        <listOfUnits>
+          <unit kind="gram" exponent="1" scale="-6" multiplier="1"/>
         </listOfUnits>
       </unitDefinition>
       <unitDefinition id="MicroGM">
@@ -42,6 +99,11 @@
         <listOfUnits>
           <unit kind="gram" exponent="1" scale="-6" multiplier="1"/>
           <unit kind="gram" exponent="-1" scale="3" multiplier="1"/>
+        </listOfUnits>
+      </unitDefinition>
+      <unitDefinition id="volume">
+        <listOfUnits>
+          <unit kind="litre" exponent="1" scale="0" multiplier="1"/>
         </listOfUnits>
       </unitDefinition>
       <unitDefinition id="L">
@@ -116,6 +178,11 @@
         <listOfUnits>
           <unit kind="litre" exponent="1" scale="0" multiplier="1"/>
           <unit kind="gram" exponent="-1" scale="3" multiplier="1"/>
+        </listOfUnits>
+      </unitDefinition>
+      <unitDefinition id="YR">
+        <listOfUnits>
+          <unit kind="second" exponent="1" scale="0" multiplier="31557600"/>
         </listOfUnits>
       </unitDefinition>
       <unitDefinition id="PER_DAY">
@@ -564,7 +631,25 @@
       </species>
     </listOfSpecies>
     <listOfParameters>
-      <parameter metaid="meta_BW" id="BW" name="body weight" value="64.42" units="kg" constant="true">
+      <parameter id="AgeRef" name="current age of reference indvididual in simulation" value="30" units="YR" constant="true"/>
+      <parameter id="AgeInit" name="age at start of simulation" value="30" units="YR" constant="true"/>
+      <parameter metaid="meta_Age" id="Age" name="age during simulation" units="YR" constant="false">
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
+            <rdf:Description rdf:about="#meta_Age">
+              <bqmodel:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="http://purl.obolibrary.org/obo/PBPKO_00521"/>
+                </rdf:Bag>
+              </bqmodel:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </parameter>
+      <parameter id="BWRef" name="body weight of reference indvididual in simulation" value="64.42" units="kg" constant="true"/>
+      <parameter id="BWBirth" name="population nominal body weight at birth" value="3.68" units="kg" constant="true"/>
+      <parameter id="deltaBW" name="relative body weight of reference individual compared to population nominal body weight" units="UNITLESS" constant="false"/>
+      <parameter metaid="meta_BW" id="BW" name="body weight" units="kg" constant="false">
         <annotation>
           <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
             <rdf:Description rdf:about="#meta_BW">
@@ -1180,6 +1265,13 @@
       <parameter id="CL_OAT4" name="Kidney OAT4 transport clearance" units="L_PER_DAY" constant="false"/>
       <parameter id="CL_reabsorption" name="Net kidney reabsorption clearance limited to nonnegative values" units="L_PER_DAY" constant="false"/>
     </listOfParameters>
+    <listOfInitialAssignments>
+      <initialAssignment symbol="Age">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <ci> AgeInit </ci>
+        </math>
+      </initialAssignment>
+    </listOfInitialAssignments>
     <listOfRules>
       <assignmentRule variable="Intestine_lumen">
         <math xmlns="http://www.w3.org/1998/Math/MathML">
@@ -1234,6 +1326,41 @@
       <assignmentRule variable="Rest">
         <math xmlns="http://www.w3.org/1998/Math/MathML">
           <ci> VRest </ci>
+        </math>
+      </assignmentRule>
+      <rateRule variable="Age">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <divide/>
+            <cn type="integer"> 1 </cn>
+            <cn type="integer"> 365 </cn>
+          </apply>
+        </math>
+      </rateRule>
+      <assignmentRule variable="deltaBW">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <divide/>
+            <ci> BWRef </ci>
+            <apply>
+              <ci> f_BW </ci>
+              <ci> AgeRef </ci>
+              <ci> BWBirth </ci>
+            </apply>
+          </apply>
+        </math>
+      </assignmentRule>
+      <assignmentRule variable="BW">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <times/>
+            <ci> deltaBW </ci>
+            <apply>
+              <ci> f_BW </ci>
+              <ci> Age </ci>
+              <ci> BWBirth </ci>
+            </apply>
+          </apply>
         </math>
       </assignmentRule>
       <assignmentRule variable="VBrainc">

@@ -1,7 +1,16 @@
 reference_scenarios:
   - id: pfoa_oral_repeated
-    output_file: ./validation/outputs/reference/R/oral_repeated/pbk_pfoa_pachoulide_2026.csv
+    output_file: ./validation/outputs/reference/oral_repeated/pbk_pfoa_pachoulide_2026.csv
     file_path: validation/R/pfoa_oral_repeated.R
   - id: pfos_oral_repeated
-    output_file: ./validation/outputs/reference/R/oral_repeated/pbk_pfos_pachoulide_2026.csv
+    output_file: ./validation/outputs/reference/oral_repeated/pbk_pfos_pachoulide_2026.csv
     file_path: validation/R/pfos_oral_repeated.R
+  - id: pfba_oral_repeated
+    output_file: ./validation/outputs/reference/oral_repeated/pbk_pfba_pachoulide_2026.csv
+    file_path: validation/R/pfba_oral_repeated.R
+  - id: adona_oral_repeated
+    output_file: ./validation/outputs/reference/oral_repeated/pbk_adona_pachoulide_2026.csv
+    file_path: validation/R/adona_oral_repeated.R
+  - id: hfpo-da_oral_repeated
+    output_file: ./validation/outputs/reference/oral_repeated/pbk_hfpo-da_pachoulide_2026.csv
+    file_path: validation/R/hfpo-da_oral_repeated.R
