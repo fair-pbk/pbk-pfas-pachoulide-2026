@@ -65,11 +65,6 @@
       </functionDefinition>
     </listOfFunctionDefinitions>
     <listOfUnitDefinitions>
-      <unitDefinition id="time_unit">
-        <listOfUnits>
-          <unit kind="second" exponent="1" scale="4" multiplier="8.64"/>
-        </listOfUnits>
-      </unitDefinition>
       <unitDefinition id="DAY">
         <listOfUnits>
           <unit kind="second" exponent="1" scale="4" multiplier="8.64"/>
@@ -78,11 +73,6 @@
       <unitDefinition id="day">
         <listOfUnits>
           <unit kind="second" exponent="1" scale="4" multiplier="8.64"/>
-        </listOfUnits>
-      </unitDefinition>
-      <unitDefinition id="substance">
-        <listOfUnits>
-          <unit kind="gram" exponent="1" scale="-6" multiplier="1"/>
         </listOfUnits>
       </unitDefinition>
       <unitDefinition id="MicroGM">
@@ -99,11 +89,6 @@
         <listOfUnits>
           <unit kind="gram" exponent="1" scale="-6" multiplier="1"/>
           <unit kind="gram" exponent="-1" scale="3" multiplier="1"/>
-        </listOfUnits>
-      </unitDefinition>
-      <unitDefinition id="volume">
-        <listOfUnits>
-          <unit kind="litre" exponent="1" scale="0" multiplier="1"/>
         </listOfUnits>
       </unitDefinition>
       <unitDefinition id="L">
@@ -188,6 +173,12 @@
       <unitDefinition id="PER_DAY">
         <listOfUnits>
           <unit kind="second" exponent="-1" scale="0" multiplier="86400"/>
+        </listOfUnits>
+      </unitDefinition>
+      <unitDefinition id="CentiM2_PER_KiloGM">
+        <listOfUnits>
+          <unit kind="metre" exponent="2" scale="-2" multiplier="1"/>
+          <unit kind="gram" exponent="-1" scale="3" multiplier="1"/>
         </listOfUnits>
       </unitDefinition>
       <unitDefinition id="CentiM2">
@@ -1239,7 +1230,7 @@
       <parameter id="fu_PTL" name="fraction unbound in proximal tubule lumen" units="UNITLESS" constant="false"/>
       <parameter id="fu_L_ec" name="fraction unbound in liver extracellular space" units="UNITLESS" constant="false"/>
       <parameter id="fu_PT_ec" name="fraction unbound in proximal tubule extracellular space" units="UNITLESS" constant="false"/>
-      <parameter id="SA_SIc" name="Intestinal surface area per kg body weight" value="1099.557" constant="true"/>
+      <parameter id="SA_SIc" name="Intestinal surface area per kg body weight" value="1099.557" units="CentiM2_PER_KiloGM" constant="true"/>
       <parameter id="SA_SI" name="Intestinal surface area" units="CentiM2" constant="false"/>
       <parameter id="Papp_SI" name="Intestinal apparent permeability" value="0.227637688" units="CentiM_PER_DAY" constant="true"/>
       <parameter id="CL_I_passive" name="Intestinal passive transport clearance" units="L_PER_DAY" constant="false"/>
