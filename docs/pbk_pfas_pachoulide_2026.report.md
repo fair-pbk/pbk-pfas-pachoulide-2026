@@ -170,94 +170,94 @@
 
 ## Parameters
 
-| id                              | name                                                                               | unit            | model qualifier                            |
-|:--------------------------------|:-----------------------------------------------------------------------------------|:----------------|:-------------------------------------------|
-| BW                              | body weight                                                                        | kg              | http://purl.obolibrary.org/obo/PBPKO_00008 |
-| QC                              | Plasma cardiac output                                                              | L/d             | http://purl.obolibrary.org/obo/PBPKO_00528 |
-| HCT                             | hematocrit                                                                         | dimensionless   | http://purl.obolibrary.org/obo/PBPKO_00527 |
-| VIntestine_lumenc               | volume fraction of intestine lumen                                                 | L/kg            | http://purl.obolibrary.org/obo/PBPKO_00070 |
-| VIntestine_tissuec              | volume fraction of intestine tissue                                                | L/kg            | http://purl.obolibrary.org/obo/PBPKO_00070 |
-| VLiverc                         | volume fraction of liver                                                           | L/kg            | http://purl.obolibrary.org/obo/PBPKO_00078 |
-| VLiver_icc                      | Fractional volume of intracellular space                                           | dimensionless   | *not specified*                            |
-| VLiver_ecc                      | Fractional volume of extracellular space                                           | dimensionless   | *not specified*                            |
-| VBrainc                         | volume fraction of brain                                                           | L/kg            | http://purl.obolibrary.org/obo/PBPKO_00094 |
-| VBloodc                         | volume fraction of blood                                                           | L/kg            | http://purl.obolibrary.org/obo/PBPKO_00627 |
-| VKidneyc                        | volume fraction of kidney                                                          | L/kg            | http://purl.obolibrary.org/obo/PBPKO_00080 |
-| VAdiposec                       | volume fraction of adipose tissue                                                  | L/kg            | http://purl.obolibrary.org/obo/PBPKO_00086 |
-| VKidney_proximal_tubulec        | Volume fraction of proximal tubule with respect to kidney volume                   | dimensionless   | *not specified*                            |
-| VKidney_proximal_tubule_tissuec | Volume fraction of proximal tubule tissue with respect to proximal tubule volume   | dimensionless   | *not specified*                            |
-| VKidney_proximal_tubule_lumenc  | Volume fraction of proximal tubule lumen with respect to proximal tubule volume    | dimensionless   | *not specified*                            |
-| VKidney_rest_lumenc             | Volume fraction of rest kidney lumen rest kidney volume                            | dimensionless   | *not specified*                            |
-| MAc                             | Adipose mass                                                                       | L/kg            | http://purl.obolibrary.org/obo/PBPKO_00086 |
-| VIntestine_lumen                | volume of intestine lumen                                                          | L               | http://purl.obolibrary.org/obo/PBPKO_00524 |
-| VIntestine_tissue               | volume of intestine tissue                                                         | L               | http://purl.obolibrary.org/obo/PBPKO_00524 |
-| VKidney                         | volume of kidney                                                                   | L               | http://purl.obolibrary.org/obo/PBPKO_00079 |
-| VKidney_proximal_tubule         | Proximal tubule volume                                                             | L               | *not specified*                            |
-| VKidney_proximal_tubule_tissue  | volume of kidney proximal tubule tissue                                            | L               | http://purl.obolibrary.org/obo/PBPKO_00079 |
-| VKidney_proximal_tubule_lumen   | volume of kidney proximal tubule lumen                                             | L               | http://purl.obolibrary.org/obo/PBPKO_00079 |
-| VKidney_rest_lumen              | volume of rest of kidney lumen                                                     | L               | http://purl.obolibrary.org/obo/PBPKO_00079 |
-| VKidney_rest_tissue             | volume of rest of kidney tissue                                                    | L               | http://purl.obolibrary.org/obo/PBPKO_00079 |
-| VLiver                          | volume of liver                                                                    | L               | http://purl.obolibrary.org/obo/PBPKO_00077 |
-| VLiver_extracellular            | volume of liver extracellular                                                      | L               | http://purl.obolibrary.org/obo/PBPKO_00077 |
-| VLiver_intracellular            | volume of liver intracellular                                                      | L               | http://purl.obolibrary.org/obo/PBPKO_00077 |
-| VAdipose                        | volume of adipose tissue                                                           | L               | http://purl.obolibrary.org/obo/PBPKO_00085 |
-| VPlasma                         | volume of plasma                                                                   | L               | http://purl.obolibrary.org/obo/PBPKO_00103 |
-| Vtotc                           | Fraction of body weight that contributes to distribution of the compound           | L/kg            | *not specified*                            |
-| VRest                           | volume of restbody                                                                 | L               | http://purl.obolibrary.org/obo/PBPKO_00105 |
-| QAdiposec                       | blood fraction to adipose tissue                                                   | dimensionless   | http://purl.obolibrary.org/obo/PBPKO_00033 |
-| QAdipose                        | plasma flow to adipose                                                             | L/d             | http://purl.obolibrary.org/obo/PBPKO_00032 |
-| QIntestinec                     | Blood flow fraction to intestine tissue                                            | dimensionless   | http://purl.obolibrary.org/obo/PBPKO_00017 |
-| QIntestine                      | plasma flow to intestine                                                           | L/d             | http://purl.obolibrary.org/obo/PBPKO_00531 |
-| QLiverc                         | blood fraction to liver                                                            | dimensionless   | http://purl.obolibrary.org/obo/PBPKO_00025 |
-| QLiver                          | plasma flow to liver                                                               | L/d             | http://purl.obolibrary.org/obo/PBPKO_00024 |
-| QKidneyc                        | blood fraction to kidney                                                           | dimensionless   | http://purl.obolibrary.org/obo/PBPKO_00027 |
-| QKidney                         | plasma flow to kidney                                                              | L/d             | http://purl.obolibrary.org/obo/PBPKO_00026 |
-| QRest                           | plasma flow to rest of the body                                                    | L/d             | http://purl.obolibrary.org/obo/PBPKO_00050 |
-| PIntestinec                     | Partition coefficient plasma / intestine tissue before unbound-fraction adjustment | dimensionless   | *not specified*                            |
-| PIntestine                      | Partition coefficient plasma / intestine tissue                                    | dimensionless   | http://purl.obolibrary.org/obo/PBPKO_00168 |
-| fup                             | fraction unbound in plasma                                                         | dimensionless   | http://purl.obolibrary.org/obo/PBPKO_00591 |
-| PKidneyc                        | Partition coefficient plasma / kidney before unbound-fraction adjustment           | dimensionless   | *not specified*                            |
-| PKidney                         | Partition coefficient plasma / kidney                                              | dimensionless   | http://purl.obolibrary.org/obo/PBPKO_00171 |
-| PLiverc                         | Partition coefficient plasma / liver before unbound-fraction adjustment            | dimensionless   | *not specified*                            |
-| PLiver                          | Partition coefficient plasma / liver                                               | dimensionless   | http://purl.obolibrary.org/obo/PBPKO_00170 |
-| PAdiposec                       | Partition coefficient plasma / adipose before unbound-fraction adjustment          | dimensionless   | *not specified*                            |
-| PAdipose                        | Partition coefficient plasma / adipose                                             | dimensionless   | http://purl.obolibrary.org/obo/PBPKO_00174 |
-| PRestc                          | Partition coefficient plasma / restbody before unbound-fraction adjustment         | dimensionless   | *not specified*                            |
-| PRest                           | Partition coefficient plasma / Restbody                                            | dimensionless   | http://purl.obolibrary.org/obo/PBPKO_00518 |
-| GFR                             | glomerular filtration rate                                                         | L/d             | http://purl.obolibrary.org/obo/PBPKO_00065 |
-| kfe                             | fecal excretion                                                                    | /d              | http://purl.obolibrary.org/obo/PBPKO_00230 |
-| CL_menses                       | Plasma menstrual loss                                                              | L/d             | *not specified*                            |
-| PMR_PTL                         | plasma to proximal tubule lumen albumin ratio                                      | dimensionless   | *not specified*                            |
-| PMR_L_ec                        | plasma to liver albumin ratio                                                      | dimensionless   | *not specified*                            |
-| PMR_PT_ec                       | plasma to liver albumin ratio                                                      | dimensionless   | *not specified*                            |
-| QTubule                         | proximaltubule fluid flow                                                          | L/d             | *not specified*                            |
-| QUrine                          | Urine secretion flow                                                               | L/d             | *not specified*                            |
-| fu_PTL                          | fraction unbound in proximal tubule lumen                                          | dimensionless   | *not specified*                            |
-| fu_L_ec                         | fraction unbound in liver extracellular space                                      | dimensionless   | *not specified*                            |
-| fu_PT_ec                        | fraction unbound in proximal tubule extracellular space                            | dimensionless   | *not specified*                            |
-| SA_SIc                          | Intestinal surface area per kg body weight                                         | *not specified* | *not specified*                            |
-| SA_SI                           | Intestinal surface area                                                            | cm^2            | *not specified*                            |
-| Papp_SI                         | Intestinal apparent permeability                                                   | cm/d            | *not specified*                            |
-| CL_I_passive                    | Intestinal passive transport clearance                                             | L/d             | *not specified*                            |
-| CL_OATP2B1_Ic                   | Intestinal OATP2B1 transport clearance per kg tissue                               | L/d/kg          | *not specified*                            |
-| CL_OATP2B1_I                    | Intestinal OATP2B1 transport clearance                                             | L/d             | *not specified*                            |
-| CL_I                            | Intestinal net uptake clearance                                                    | L/d             | *not specified*                            |
-| CL_OATP1B1c                     | Liver OATP1B1 transport clearance per kg tissue                                    | L/d/kg          | *not specified*                            |
-| CL_OATP1B1                      | Liver OATP1B1 transport clearance                                                  | L/d             | *not specified*                            |
-| CL_OATP1B3c                     | Liver OATP1B3 transport clearance per kg tissue                                    | L/d/kg          | *not specified*                            |
-| CL_OATP1B3                      | Liver OATP1B3 transport clearance                                                  | L/d             | *not specified*                            |
-| CL_OATP2B1_Lc                   | Liver OATP2B1 transport clearance per kg tissue                                    | L/d/kg          | *not specified*                            |
-| CL_OATP2B1_L                    | Liver OATP2B1 transport clearance                                                  | L/d             | *not specified*                            |
-| CL_NTCPc                        | Liver NTCP transport clearance per kg tissue                                       | L/d/kg          | *not specified*                            |
-| CL_NTCP                         | Liver NTCP transport clearance                                                     | L/d             | *not specified*                            |
-| CL_BSEPc                        | Liver BSEP excretion clearance per kg tissue                                       | L/d/kg          | *not specified*                            |
-| CL_excretion_L                  | Liver BSEP excretion clearance                                                     | L/d             | *not specified*                            |
-| CL_L                            | Net liver transport clearance                                                      | L/d             | *not specified*                            |
-| CL_OAT3c                        | Kidney OAT3 transport clearance per kg tissue                                      | L/d/kg          | *not specified*                            |
-| CL_OAT3                         | Kidney OAT3 transport clearance                                                    | L/d             | *not specified*                            |
-| CL_OAT1c                        | Kidney OAT1 transport clearance per kg tissue                                      | L/d/kg          | *not specified*                            |
-| CL_OAT1                         | Kidney OAT1 transport clearance                                                    | L/d             | *not specified*                            |
-| CL_OAT4c                        | Kidney OAT4 transport clearance per kg tissue                                      | L/d/kg          | *not specified*                            |
-| CL_OAT4                         | Kidney OAT4 transport clearance                                                    | L/d             | *not specified*                            |
-| CL_reabsorption                 | Net kidney reabsorption clearance limited to nonnegative values                    | L/d             | *not specified*                            |
+| id                              | name                                                                               | unit          | model qualifier                            |
+|:--------------------------------|:-----------------------------------------------------------------------------------|:--------------|:-------------------------------------------|
+| BW                              | body weight                                                                        | kg            | http://purl.obolibrary.org/obo/PBPKO_00008 |
+| QC                              | Plasma cardiac output                                                              | L/d           | http://purl.obolibrary.org/obo/PBPKO_00528 |
+| HCT                             | hematocrit                                                                         | dimensionless | http://purl.obolibrary.org/obo/PBPKO_00527 |
+| VIntestine_lumenc               | volume fraction of intestine lumen                                                 | L/kg          | http://purl.obolibrary.org/obo/PBPKO_00070 |
+| VIntestine_tissuec              | volume fraction of intestine tissue                                                | L/kg          | http://purl.obolibrary.org/obo/PBPKO_00070 |
+| VLiverc                         | volume fraction of liver                                                           | L/kg          | http://purl.obolibrary.org/obo/PBPKO_00078 |
+| VLiver_icc                      | Fractional volume of intracellular space                                           | dimensionless | *not specified*                            |
+| VLiver_ecc                      | Fractional volume of extracellular space                                           | dimensionless | *not specified*                            |
+| VBrainc                         | volume fraction of brain                                                           | L/kg          | http://purl.obolibrary.org/obo/PBPKO_00094 |
+| VBloodc                         | volume fraction of blood                                                           | L/kg          | http://purl.obolibrary.org/obo/PBPKO_00627 |
+| VKidneyc                        | volume fraction of kidney                                                          | L/kg          | http://purl.obolibrary.org/obo/PBPKO_00080 |
+| VAdiposec                       | volume fraction of adipose tissue                                                  | L/kg          | http://purl.obolibrary.org/obo/PBPKO_00086 |
+| VKidney_proximal_tubulec        | Volume fraction of proximal tubule with respect to kidney volume                   | dimensionless | *not specified*                            |
+| VKidney_proximal_tubule_tissuec | Volume fraction of proximal tubule tissue with respect to proximal tubule volume   | dimensionless | *not specified*                            |
+| VKidney_proximal_tubule_lumenc  | Volume fraction of proximal tubule lumen with respect to proximal tubule volume    | dimensionless | *not specified*                            |
+| VKidney_rest_lumenc             | Volume fraction of rest kidney lumen rest kidney volume                            | dimensionless | *not specified*                            |
+| MAc                             | Adipose mass                                                                       | L/kg          | http://purl.obolibrary.org/obo/PBPKO_00086 |
+| VIntestine_lumen                | volume of intestine lumen                                                          | L             | http://purl.obolibrary.org/obo/PBPKO_00524 |
+| VIntestine_tissue               | volume of intestine tissue                                                         | L             | http://purl.obolibrary.org/obo/PBPKO_00524 |
+| VKidney                         | volume of kidney                                                                   | L             | http://purl.obolibrary.org/obo/PBPKO_00079 |
+| VKidney_proximal_tubule         | Proximal tubule volume                                                             | L             | *not specified*                            |
+| VKidney_proximal_tubule_tissue  | volume of kidney proximal tubule tissue                                            | L             | http://purl.obolibrary.org/obo/PBPKO_00079 |
+| VKidney_proximal_tubule_lumen   | volume of kidney proximal tubule lumen                                             | L             | http://purl.obolibrary.org/obo/PBPKO_00079 |
+| VKidney_rest_lumen              | volume of rest of kidney lumen                                                     | L             | http://purl.obolibrary.org/obo/PBPKO_00079 |
+| VKidney_rest_tissue             | volume of rest of kidney tissue                                                    | L             | http://purl.obolibrary.org/obo/PBPKO_00079 |
+| VLiver                          | volume of liver                                                                    | L             | http://purl.obolibrary.org/obo/PBPKO_00077 |
+| VLiver_extracellular            | volume of liver extracellular                                                      | L             | http://purl.obolibrary.org/obo/PBPKO_00077 |
+| VLiver_intracellular            | volume of liver intracellular                                                      | L             | http://purl.obolibrary.org/obo/PBPKO_00077 |
+| VAdipose                        | volume of adipose tissue                                                           | L             | http://purl.obolibrary.org/obo/PBPKO_00085 |
+| VPlasma                         | volume of plasma                                                                   | L             | http://purl.obolibrary.org/obo/PBPKO_00103 |
+| Vtotc                           | Fraction of body weight that contributes to distribution of the compound           | L/kg          | *not specified*                            |
+| VRest                           | volume of restbody                                                                 | L             | http://purl.obolibrary.org/obo/PBPKO_00105 |
+| QAdiposec                       | blood fraction to adipose tissue                                                   | dimensionless | http://purl.obolibrary.org/obo/PBPKO_00033 |
+| QAdipose                        | plasma flow to adipose                                                             | L/d           | http://purl.obolibrary.org/obo/PBPKO_00032 |
+| QIntestinec                     | Blood flow fraction to intestine tissue                                            | dimensionless | http://purl.obolibrary.org/obo/PBPKO_00017 |
+| QIntestine                      | plasma flow to intestine                                                           | L/d           | http://purl.obolibrary.org/obo/PBPKO_00531 |
+| QLiverc                         | blood fraction to liver                                                            | dimensionless | http://purl.obolibrary.org/obo/PBPKO_00025 |
+| QLiver                          | plasma flow to liver                                                               | L/d           | http://purl.obolibrary.org/obo/PBPKO_00024 |
+| QKidneyc                        | blood fraction to kidney                                                           | dimensionless | http://purl.obolibrary.org/obo/PBPKO_00027 |
+| QKidney                         | plasma flow to kidney                                                              | L/d           | http://purl.obolibrary.org/obo/PBPKO_00026 |
+| QRest                           | plasma flow to rest of the body                                                    | L/d           | http://purl.obolibrary.org/obo/PBPKO_00050 |
+| PIntestinec                     | Partition coefficient plasma / intestine tissue before unbound-fraction adjustment | dimensionless | *not specified*                            |
+| PIntestine                      | Partition coefficient plasma / intestine tissue                                    | dimensionless | http://purl.obolibrary.org/obo/PBPKO_00168 |
+| fup                             | fraction unbound in plasma                                                         | dimensionless | http://purl.obolibrary.org/obo/PBPKO_00591 |
+| PKidneyc                        | Partition coefficient plasma / kidney before unbound-fraction adjustment           | dimensionless | *not specified*                            |
+| PKidney                         | Partition coefficient plasma / kidney                                              | dimensionless | http://purl.obolibrary.org/obo/PBPKO_00171 |
+| PLiverc                         | Partition coefficient plasma / liver before unbound-fraction adjustment            | dimensionless | *not specified*                            |
+| PLiver                          | Partition coefficient plasma / liver                                               | dimensionless | http://purl.obolibrary.org/obo/PBPKO_00170 |
+| PAdiposec                       | Partition coefficient plasma / adipose before unbound-fraction adjustment          | dimensionless | *not specified*                            |
+| PAdipose                        | Partition coefficient plasma / adipose                                             | dimensionless | http://purl.obolibrary.org/obo/PBPKO_00174 |
+| PRestc                          | Partition coefficient plasma / restbody before unbound-fraction adjustment         | dimensionless | *not specified*                            |
+| PRest                           | Partition coefficient plasma / Restbody                                            | dimensionless | http://purl.obolibrary.org/obo/PBPKO_00518 |
+| GFR                             | glomerular filtration rate                                                         | L/d           | http://purl.obolibrary.org/obo/PBPKO_00065 |
+| kfe                             | fecal excretion                                                                    | /d            | http://purl.obolibrary.org/obo/PBPKO_00230 |
+| CL_menses                       | Plasma menstrual loss                                                              | L/d           | *not specified*                            |
+| PMR_PTL                         | plasma to proximal tubule lumen albumin ratio                                      | dimensionless | *not specified*                            |
+| PMR_L_ec                        | plasma to liver albumin ratio                                                      | dimensionless | *not specified*                            |
+| PMR_PT_ec                       | plasma to liver albumin ratio                                                      | dimensionless | *not specified*                            |
+| QTubule                         | proximaltubule fluid flow                                                          | L/d           | *not specified*                            |
+| QUrine                          | Urine secretion flow                                                               | L/d           | *not specified*                            |
+| fu_PTL                          | fraction unbound in proximal tubule lumen                                          | dimensionless | *not specified*                            |
+| fu_L_ec                         | fraction unbound in liver extracellular space                                      | dimensionless | *not specified*                            |
+| fu_PT_ec                        | fraction unbound in proximal tubule extracellular space                            | dimensionless | *not specified*                            |
+| SA_SIc                          | Intestinal surface area per kg body weight                                         | cm^2/kg       | *not specified*                            |
+| SA_SI                           | Intestinal surface area                                                            | cm^2          | *not specified*                            |
+| Papp_SI                         | Intestinal apparent permeability                                                   | cm/d          | *not specified*                            |
+| CL_I_passive                    | Intestinal passive transport clearance                                             | L/d           | *not specified*                            |
+| CL_OATP2B1_Ic                   | Intestinal OATP2B1 transport clearance per kg tissue                               | L/d/kg        | *not specified*                            |
+| CL_OATP2B1_I                    | Intestinal OATP2B1 transport clearance                                             | L/d           | *not specified*                            |
+| CL_I                            | Intestinal net uptake clearance                                                    | L/d           | *not specified*                            |
+| CL_OATP1B1c                     | Liver OATP1B1 transport clearance per kg tissue                                    | L/d/kg        | *not specified*                            |
+| CL_OATP1B1                      | Liver OATP1B1 transport clearance                                                  | L/d           | *not specified*                            |
+| CL_OATP1B3c                     | Liver OATP1B3 transport clearance per kg tissue                                    | L/d/kg        | *not specified*                            |
+| CL_OATP1B3                      | Liver OATP1B3 transport clearance                                                  | L/d           | *not specified*                            |
+| CL_OATP2B1_Lc                   | Liver OATP2B1 transport clearance per kg tissue                                    | L/d/kg        | *not specified*                            |
+| CL_OATP2B1_L                    | Liver OATP2B1 transport clearance                                                  | L/d           | *not specified*                            |
+| CL_NTCPc                        | Liver NTCP transport clearance per kg tissue                                       | L/d/kg        | *not specified*                            |
+| CL_NTCP                         | Liver NTCP transport clearance                                                     | L/d           | *not specified*                            |
+| CL_BSEPc                        | Liver BSEP excretion clearance per kg tissue                                       | L/d/kg        | *not specified*                            |
+| CL_excretion_L                  | Liver BSEP excretion clearance                                                     | L/d           | *not specified*                            |
+| CL_L                            | Net liver transport clearance                                                      | L/d           | *not specified*                            |
+| CL_OAT3c                        | Kidney OAT3 transport clearance per kg tissue                                      | L/d/kg        | *not specified*                            |
+| CL_OAT3                         | Kidney OAT3 transport clearance                                                    | L/d           | *not specified*                            |
+| CL_OAT1c                        | Kidney OAT1 transport clearance per kg tissue                                      | L/d/kg        | *not specified*                            |
+| CL_OAT1                         | Kidney OAT1 transport clearance                                                    | L/d           | *not specified*                            |
+| CL_OAT4c                        | Kidney OAT4 transport clearance per kg tissue                                      | L/d/kg        | *not specified*                            |
+| CL_OAT4                         | Kidney OAT4 transport clearance                                                    | L/d           | *not specified*                            |
+| CL_reabsorption                 | Net kidney reabsorption clearance limited to nonnegative values                    | L/d           | *not specified*                            |
 
