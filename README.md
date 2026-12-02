@@ -6,7 +6,7 @@ This repository contains the source code of a FAIR reimplementation of the PFAS 
 
 # Model implementation
 
-The file [pbk_pfas_pachoulide_2026.ant](model/pbk_pfas_pachoulide_2026.ant) is the Antimony implementation. The file [pbk_pfas_pachoulide_2026.csv](model/pbk_pfas_pachoulide_2026.csv) contains the unit specifications and the model element annotations according the FAIR PBK standard, using the harmonized terminology of the [PBPKO ontology](https://github.com/InSilicoVida-Research-Lab/pbpko). A diagram of the model compartments and species is shown below.
+The file [pbk_pfas_pachoulide_2026.ant](model/pbk_pfas_pachoulide_2026.ant) is the Antimony implementation. The file [pbk_pfas_pachoulide_2026.csv](model/pbk_pfas_pachoulide_2026.annotations.csv) contains the unit specifications and the model element annotations according the FAIR PBK standard, using the harmonized terminology of the [PBPKO ontology](https://github.com/InSilicoVida-Research-Lab/pbpko). A diagram of the model compartments and species is shown below.
 
 ![Model diagram of the PBK model](docs/pbk_pfas_pachoulide_2026.report.svg)
 
