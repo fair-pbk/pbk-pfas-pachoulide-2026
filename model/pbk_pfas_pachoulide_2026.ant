@@ -1,7 +1,3 @@
-function f_BW(age, BW_birth)
-    BW_birth + 4.47*age - 0.093*age^2 + 0.00061*age^3
-end
-
 model pbk_pfas_pachoulide_2026()
 
   // Unit definitions:
@@ -27,25 +23,16 @@ model pbk_pfas_pachoulide_2026()
   unit MicroGM_PER_DAY = 1e-6 gram / 86400 second;
 
   // Parameter definitions
-  AgeRef = 30         # reference age [yr]
-  AgeInit = 30        # age at start of simulation [yr]
-  Age = AgeInit       # age during simulation [yr]
-  Age' = 1/365        # Age increase [yr/d]
-
-  BWRef = 64.42       # reference body weight [kg]
-  BWBirth = 3.68      # nominal body weight at birth (of population) [kg]
-  deltaBW := BWRef / f_BW(AgeRef, BWBirth)  # individual deviation of nominal BW [-]
-  BW := deltaBW * f_BW(Age, BWBirth)        # body weight during simulation [kg]
-
+  BW = 64.44        # body weight; kg
   QC = 5388.262    # cardiac output; L/d
-  HCT = 0.3645      # hematocrit 
+  HCT = 0.3645      # hematocrit
 
   # Compartment volume fractions
   VIntestine_lumenc = 0.038     # Intenstinal lumen volume fraction; L/kg bw
-  VIntestine_tissuec = 0.014    # Intenstinal tissue volume fraction; L/kg bw  
+  VIntestine_tissuec = 0.014    # Intenstinal tissue volume fraction; L/kg bw
   VLiverc = 0.0248;             # Total liver tissue volume fraction; L/ kg bw
   VLiver_icc = 0.835            # Fractional volume of intraceullar space
-  VLiver_ecc = 0.161            # Fractional volume of extraceullar space  
+  VLiver_ecc = 0.161            # Fractional volume of extraceullar space
   VBrainc := 1.45/BW;           # Total brain tissue volume fraction; L/ kg bw
   VBloodc = 0.0761;            # Total blood volume fraction; L/ kg bw
   VKidneyc = 0.00421;          # Total kidney tissue volume fraction; L/ kg bw
@@ -54,9 +41,9 @@ model pbk_pfas_pachoulide_2026()
   VKidney_proximal_tubule_tissuec = 0.53853 # Volume fraction of proximal tubule tissue with respect to proximal tubule volume; [-]
   VKidney_proximal_tubule_lumenc = 0.403 # Volume fraction of proximal tubule tissue with respect to proximal tubule volume; [-]
   VKidney_rest_lumenc = 0.283 # Volume fraction of rest kidney lumen rest kidney volume; [-]
-  
-  MAc = 1.4876 # Adispose mass fraction 
-  
+
+  MAc = 1.4876 # Adispose mass fraction
+
   # Compartment volumes
   VIntestine_lumen := VIntestine_lumenc*BW      # Intenstinal lumen volume; L
   VIntestine_tissue := VIntestine_tissuec*BW    # Intenstinal tissue volume; L
@@ -86,7 +73,7 @@ model pbk_pfas_pachoulide_2026()
   QKidney := (QKidneyc/0.96)*QC;
   QRest := QC - (QAdipose + QIntestine + QKidney + QLiver);
 
-  # Partition coefficients 
+  # Partition coefficients
   PIntestinec = 85.19237
   PIntestine := PIntestinec*fup
   PKidneyc = 127.5257
@@ -100,7 +87,7 @@ model pbk_pfas_pachoulide_2026()
 
   # Generic physiological parameters
   GFR = 182.5913; # L/d
-  kfe = 3.36 # /d  
+  kfe = 3.36 # /d
   CL_menses = 0.0008561644; # Clearance via mentruation; L/d
   PMR_PTL = 47.61905     # plasma to proximal tubule lumen albumin ratio ; assuming the ratio stays constant when albumin serum concentration fluctuates
   PMR_L_ec = 2.150538    # plasma to liver albumin ratio ; assuming the ratio stays constant when albumin serum concentration fluctuates
@@ -113,7 +100,7 @@ model pbk_pfas_pachoulide_2026()
   fu_PTL := PMR_PTL*fup/(1 + ((PMR_PTL-1)*fup))       # proximal tubule lumen
   fu_L_ec := PMR_L_ec*fup/(1 + ((PMR_L_ec-1)*fup))    # liver extracellular space
   fu_PT_ec := PMR_PT_ec*fup/(1 + ((PMR_PT_ec-1)*fup)) # proximal tubule extracellular space
-    
+
   # Transporters
 
   # Intestinal surface area
@@ -121,20 +108,20 @@ model pbk_pfas_pachoulide_2026()
   SA_SI := SA_SIc * BW # cm2
 
   # Passive transport
-  Papp_SI = 0.227637688 # cm/d 
+  Papp_SI = 0.227637688 # cm/d
   CL_I_passive := Papp_SI * SA_SI / 1000 # L/d
 
   # Active transport
   CL_OATP2B1_Ic = 5748.805 # L/d/kg tissue
   CL_OATP2B1_I := CL_OATP2B1_Ic * VIntestine_lumen # L/d
 
-  # Intestinal net uptake 
+  # Intestinal net uptake
   CL_I := CL_I_passive + CL_OATP2B1_I
 
   # Liver transporters
   CL_OATP1B1c = 26033.85 # L/d/kg tissue
   CL_OATP1B1 := CL_OATP1B1c * VLiver_intracellular * fu_L_ec # L/d
-  
+
   CL_OATP1B3c = 1502.675 # L/d/kg tissue
   CL_OATP1B3 := CL_OATP1B3c * VLiver_intracellular * fu_L_ec # L/d
 
@@ -150,17 +137,17 @@ model pbk_pfas_pachoulide_2026()
   # Net liver transport
   CL_L := CL_OATP1B1 + CL_OATP1B3 + CL_OATP2B1_L + CL_NTCP # L/d
 
-  # Kidney 
+  # Kidney
   CL_OAT3c = 21286.7 # L/d/kg tissue
-  CL_OAT3 := CL_OAT3c *VKidney_proximal_tubule*fu_PT_ec # L/d 
+  CL_OAT3 := CL_OAT3c *VKidney_proximal_tubule*fu_PT_ec # L/d
 
   CL_OAT1c = 15649.13 # L/d/kg tissue
-  CL_OAT1 := CL_OAT1c *VKidney_proximal_tubule*fu_PT_ec # L/d 
+  CL_OAT1 := CL_OAT1c *VKidney_proximal_tubule*fu_PT_ec # L/d
 
-  CL_OAT4c = 1114026 # L/d/kg tissue 
-  CL_OAT4 := CL_OAT4c *VKidney_proximal_tubule*fu_PTL # L/d  
-  
-  CL_reabsorption := piecewise(CL_OAT4 - CL_OAT1 - CL_OAT3, CL_OAT4 - CL_OAT1 - CL_OAT3 > 0, 0) 
+  CL_OAT4c = 1114026 # L/d/kg tissue
+  CL_OAT4 := CL_OAT4c *VKidney_proximal_tubule*fu_PTL # L/d
+
+  CL_reabsorption := piecewise(CL_OAT4 - CL_OAT1 - CL_OAT3, CL_OAT4 - CL_OAT1 - CL_OAT3 > 0, 0)
 
   // Compartments and Compartment initializations:
   compartment Intestine_lumen := VIntestine_lumen;
@@ -169,34 +156,34 @@ model pbk_pfas_pachoulide_2026()
   compartment Liver_intracellular := VLiver_intracellular;
   compartment Plasma := VPlasma;
   compartment Kidney_proximal_tubule_tissue := VKidney_proximal_tubule_tissue;
-  compartment Kidney_proximal_tubule_lumen := VKidney_proximal_tubule_lumen; 
-  compartment Kidney_rest_tissue := VKidney_rest_tissue;  
+  compartment Kidney_proximal_tubule_lumen := VKidney_proximal_tubule_lumen;
+  compartment Kidney_rest_tissue := VKidney_rest_tissue;
   compartment Kidney_rest_lumen := VKidney_rest_lumen
   compartment Adipose := VAdipose;
   compartment Rest := VRest;
-  compartment Feces = 1;  
-  compartment Urine = 1;  
+  compartment Feces = 1;
+  compartment Urine = 1;
   compartment Menstrual = 1;
- 
+
   // Species and Species initializations:
-  substanceOnly species AIntestine_lumen in Intestine_lumen = 0 
+  substanceOnly species AIntestine_lumen in Intestine_lumen = 0
   substanceOnly species AIntestine_tissue in Intestine_tissue = 0
   substanceOnly species ALiver_extracellular in Liver_extracellular = 0
-  substanceOnly species ALiver_intracellular in Liver_intracellular = 0  
+  substanceOnly species ALiver_intracellular in Liver_intracellular = 0
   substanceOnly species APlasma in Plasma = 0
-  substanceOnly species AKidney_proximal_tubule_tissue in Kidney_proximal_tubule_tissue = 0  
-  substanceOnly species AKidney_proximal_tubule_lumen in Kidney_proximal_tubule_lumen = 0  
+  substanceOnly species AKidney_proximal_tubule_tissue in Kidney_proximal_tubule_tissue = 0
+  substanceOnly species AKidney_proximal_tubule_lumen in Kidney_proximal_tubule_lumen = 0
   substanceOnly species AKidney_rest_tissue in Kidney_rest_tissue = 0
   substanceOnly species AKidney_rest_lumen in Kidney_rest_lumen = 0
   substanceOnly species AAdipose in Adipose = 0
   substanceOnly species ARest in Rest = 0
-  substanceOnly species AFeces in Feces = 0  
-  substanceOnly species AUrine in Urine = 0  
-  substanceOnly species AMenstrual in Menstrual = 0  
-  
+  substanceOnly species AFeces in Feces = 0
+  substanceOnly species AUrine in Urine = 0
+  substanceOnly species AMenstrual in Menstrual = 0
+
   // Reactions:
   J1_: AIntestine_lumen                   -> AIntestine_tissue; CL_I * AIntestine_lumen / VIntestine_lumen
-  J2_: AIntestine_tissue                  -> ALiver_extracellular; QIntestine * (AIntestine_tissue / VIntestine_tissue / PIntestine); 
+  J2_: AIntestine_tissue                  -> ALiver_extracellular; QIntestine * (AIntestine_tissue / VIntestine_tissue / PIntestine);
   J3_: ALiver_extracellular               -> ALiver_intracellular; CL_L * (ALiver_extracellular / VLiver_extracellular);
   J4_: ALiver_intracellular               -> AIntestine_lumen; CL_excretion_L * (ALiver_intracellular / VLiver_intracellular);
   J5_: ALiver_extracellular               -> APlasma; (QIntestine + QLiver)*(ALiver_extracellular/VLiver_extracellular/PLiver);
@@ -217,7 +204,7 @@ model pbk_pfas_pachoulide_2026()
   J20_: APlasma                           -> AMenstrual; CL_menses*(APlasma/VPlasma);
 
   // Display Names:
-  
+
   #Intestine_lumen                  is "intestine lumen";
   #Intestine_tissue                 is "intestine tissue";
   #Liver_extracellular              is "liver extracellular";
@@ -307,7 +294,7 @@ model pbk_pfas_pachoulide_2026()
   #PRest                            is "Partition coefficient plasma / Restbody";
 
   #kabs                             is "Intestinal absorption";
-  
+
   #VmaxOATP2B1                      is "Limiting rate of OAT P2B1";
   #VmaxOATP2B1c                     is "Limiting rate of OAT P2B1 relativized by intestinal lumen volume";
   #Km_OATP2B1                       is "Michaelis-Menten constant";
@@ -323,19 +310,19 @@ model pbk_pfas_pachoulide_2026()
   #Vmax_OAT4c                       is "Limiting rate of OAT4 relativized by kidney proximal tubule";
   #Vmax_OAT4                        is "Limiting rate of OAT4";
   #Km_OAT4                          is "Michaelis-Menten constant";
-  
+
   #Vmax_BSEPc                       is "Limiting rate of BSEP relativized by liver intracellular";
   #Vmax_BSEP                        is "Limiting rate of BSEP";
   #Km_BSEP                          is "Michaelis-Menten constant";
-  
+
   #CL_menses                        is "Plasma menstrual loss";
-  
+
   #kfe                              is "fecal excretion";
-  
+
   #GFR                              is "glomerular filtration rate";
   #QUrine                           is "Urine secretion flow";
   #QTubule                          is "proximaltubule fluid flow";
-  
+
   #SAlb                             is "serum albumine concentration";
   #fup                              is "fraction unbound in plasma";
   #R_L_ec                           is "Albumin ratio between plasma and liver extracellular";
