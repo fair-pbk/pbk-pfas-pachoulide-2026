@@ -6,25 +6,25 @@ digraph {
 		color=black fillcolor=lightblue fontname=Arial href="#compartment-Intestine_lumen" label="Intestine_lumen
 [PBPKO:00478]" shape=box style="filled,rounded"
 		AIntestine_lumen [label="AIntestine_lumen
-[PBPKO:00496]" color=black fillcolor=gold href="#species-AIntestine_lumen" shape=box style="filled,rounded"]
+[PBPKO:06009]" color=black fillcolor=gold href="#species-AIntestine_lumen" shape=box style="filled,rounded"]
 	}
 	subgraph cluster_Intestine_tissue {
 		color=black fillcolor=lightblue fontname=Arial href="#compartment-Intestine_tissue" label="Intestine_tissue
 [PBPKO:00477]" shape=box style="filled,rounded"
 		AIntestine_tissue [label="AIntestine_tissue
-[PBPKO:00496]" color=black fillcolor=gold href="#species-AIntestine_tissue" shape=box style="filled,rounded"]
+[PBPKO:06015]" color=black fillcolor=gold href="#species-AIntestine_tissue" shape=box style="filled,rounded"]
 	}
 	subgraph cluster_Liver_extracellular {
 		color=black fillcolor=lightblue fontname=Arial href="#compartment-Liver_extracellular" label="Liver_extracellular
-[PBPKO:00558]" shape=box style="filled,rounded"
+[PBPKO:02010]" shape=box style="filled,rounded"
 		ALiver_extracellular [label="ALiver_extracellular
-[PBPKO:00497]" color=black fillcolor=gold href="#species-ALiver_extracellular" shape=box style="filled,rounded"]
+[PBPKO:06068]" color=black fillcolor=gold href="#species-ALiver_extracellular" shape=box style="filled,rounded"]
 	}
 	subgraph cluster_Liver_intracellular {
 		color=black fillcolor=lightblue fontname=Arial href="#compartment-Liver_intracellular" label="Liver_intracellular
-[PBPKO:00558]" shape=box style="filled,rounded"
+[PBPKO:02011]" shape=box style="filled,rounded"
 		ALiver_intracellular [label="ALiver_intracellular
-[PBPKO:00497]" color=black fillcolor=gold href="#species-ALiver_intracellular" shape=box style="filled,rounded"]
+[PBPKO:06067]" color=black fillcolor=gold href="#species-ALiver_intracellular" shape=box style="filled,rounded"]
 	}
 	subgraph cluster_Plasma {
 		color=black fillcolor=lightblue fontname=Arial href="#compartment-Plasma" label="Plasma
@@ -34,27 +34,27 @@ digraph {
 	}
 	subgraph cluster_Kidney_proximal_tubule_tissue {
 		color=black fillcolor=lightblue fontname=Arial href="#compartment-Kidney_proximal_tubule_tissue" label="Kidney_proximal_tubule_tissue
-[PBPKO:00557]" shape=box style="filled,rounded"
+[PBPKO:02009]" shape=box style="filled,rounded"
 		AKidney_proximal_tubule_tissue [label="AKidney_proximal_tubule_tissue
-[PBPKO:00498]" color=black fillcolor=gold href="#species-AKidney_proximal_tubule_tissue" shape=box style="filled,rounded"]
+[PBPKO:06065]" color=black fillcolor=gold href="#species-AKidney_proximal_tubule_tissue" shape=box style="filled,rounded"]
 	}
 	subgraph cluster_Kidney_proximal_tubule_lumen {
 		color=black fillcolor=lightblue fontname=Arial href="#compartment-Kidney_proximal_tubule_lumen" label="Kidney_proximal_tubule_lumen
-[PBPKO:00557]" shape=box style="filled,rounded"
+[-]" shape=box style="filled,rounded"
 		AKidney_proximal_tubule_lumen [label="AKidney_proximal_tubule_lumen
-[PBPKO:00498]" color=black fillcolor=gold href="#species-AKidney_proximal_tubule_lumen" shape=box style="filled,rounded"]
+[PBPKO:06066]" color=black fillcolor=gold href="#species-AKidney_proximal_tubule_lumen" shape=box style="filled,rounded"]
 	}
 	subgraph cluster_Kidney_rest_tissue {
 		color=black fillcolor=lightblue fontname=Arial href="#compartment-Kidney_rest_tissue" label="Kidney_rest_tissue
-[PBPKO:00557]" shape=box style="filled,rounded"
+[-]" shape=box style="filled,rounded"
 		AKidney_rest_tissue [label="AKidney_rest_tissue
-[PBPKO:00498]" color=black fillcolor=gold href="#species-AKidney_rest_tissue" shape=box style="filled,rounded"]
+[PBPKO:06063]" color=black fillcolor=gold href="#species-AKidney_rest_tissue" shape=box style="filled,rounded"]
 	}
 	subgraph cluster_Kidney_rest_lumen {
 		color=black fillcolor=lightblue fontname=Arial href="#compartment-Kidney_rest_lumen" label="Kidney_rest_lumen
-[PBPKO:00557]" shape=box style="filled,rounded"
+[PBPKO:02008]" shape=box style="filled,rounded"
 		AKidney_rest_lumen [label="AKidney_rest_lumen
-[PBPKO:00498]" color=black fillcolor=gold href="#species-AKidney_rest_lumen" shape=box style="filled,rounded"]
+[PBPKO:06064]" color=black fillcolor=gold href="#species-AKidney_rest_lumen" shape=box style="filled,rounded"]
 	}
 	subgraph cluster_Adipose {
 		color=black fillcolor=lightblue fontname=Arial href="#compartment-Adipose" label="Adipose
@@ -82,7 +82,7 @@ digraph {
 	}
 	subgraph cluster_Menstrual {
 		color=black fillcolor=lightblue fontname=Arial href="#compartment-Menstrual" label="Menstrual
-[-]" shape=box style="filled,rounded"
+[PBPKO:02007]" shape=box style="filled,rounded"
 		AMenstrual [label="AMenstrual
 [-]" color=black fillcolor=gold href="#species-AMenstrual" shape=box style="filled,rounded"]
 	}

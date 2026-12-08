@@ -28,32 +28,32 @@
 |:------------------------------|:------------------------------|:-------|:-------------------------------------------|
 | Intestine_lumen               | intestine lumen               | L      | http://purl.obolibrary.org/obo/PBPKO_00478 |
 | Intestine_tissue              | intestine tissue              | L      | http://purl.obolibrary.org/obo/PBPKO_00477 |
-| Liver_extracellular           | liver extracellular           | L      | http://purl.obolibrary.org/obo/PBPKO_00558 |
-| Liver_intracellular           | liver intracellular           | L      | http://purl.obolibrary.org/obo/PBPKO_00558 |
+| Liver_extracellular           | liver extracellular           | L      | http://purl.obolibrary.org/obo/PBPKO_02010 |
+| Liver_intracellular           | liver intracellular           | L      | http://purl.obolibrary.org/obo/PBPKO_02011 |
 | Plasma                        | blood plasma                  | L      | http://purl.obolibrary.org/obo/PBPKO_00488 |
-| Kidney_proximal_tubule_tissue | kidney proximal tubule tissue | L      | http://purl.obolibrary.org/obo/PBPKO_00557 |
-| Kidney_proximal_tubule_lumen  | kidney proximal tubule lumen  | L      | http://purl.obolibrary.org/obo/PBPKO_00557 |
-| Kidney_rest_tissue            | kidney rest of kidney tissue  | L      | http://purl.obolibrary.org/obo/PBPKO_00557 |
-| Kidney_rest_lumen             | kidney rest of kidney lumen   | L      | http://purl.obolibrary.org/obo/PBPKO_00557 |
+| Kidney_proximal_tubule_tissue | kidney proximal tubule tissue | L      | http://purl.obolibrary.org/obo/PBPKO_02009 |
+| Kidney_proximal_tubule_lumen  | kidney proximal tubule lumen  | L      | *not specified*                            |
+| Kidney_rest_tissue            | kidney rest of kidney tissue  | L      | *not specified*                            |
+| Kidney_rest_lumen             | kidney rest of kidney lumen   | L      | http://purl.obolibrary.org/obo/PBPKO_02008 |
 | Adipose                       | adipose                       | L      | http://purl.obolibrary.org/obo/PBPKO_00460 |
 | Rest                          | rest-of-body                  | L      | http://purl.obolibrary.org/obo/PBPKO_00450 |
 | Feces                         | feces                         | L      | http://purl.obolibrary.org/obo/PBPKO_00555 |
 | Urine                         | urine                         | L      | http://purl.obolibrary.org/obo/PBPKO_00556 |
-| Menstrual                     | menstrual plasma              | L      | *not specified*                            |
+| Menstrual                     | menstrual plasma              | L      | http://purl.obolibrary.org/obo/PBPKO_02007 |
 
 ## Species
 
 | id                             | name                                              | unit   | model qualifier                            |
 |:-------------------------------|:--------------------------------------------------|:-------|:-------------------------------------------|
-| AIntestine_lumen               | amount of chemical in intestinal lumen            | ug     | http://purl.obolibrary.org/obo/PBPKO_00496 |
-| AIntestine_tissue              | amount of chemical in intestinal tissue           | ug     | http://purl.obolibrary.org/obo/PBPKO_00496 |
-| ALiver_extracellular           | amount of chemical in liver extracellular         | ug     | http://purl.obolibrary.org/obo/PBPKO_00497 |
-| ALiver_intracellular           | amount of chemical in liver intracellular         | ug     | http://purl.obolibrary.org/obo/PBPKO_00497 |
+| AIntestine_lumen               | amount of chemical in intestinal lumen            | ug     | http://purl.obolibrary.org/obo/PBPKO_06009 |
+| AIntestine_tissue              | amount of chemical in intestinal tissue           | ug     | http://purl.obolibrary.org/obo/PBPKO_06015 |
+| ALiver_extracellular           | amount of chemical in liver extracellular         | ug     | http://purl.obolibrary.org/obo/PBPKO_06068 |
+| ALiver_intracellular           | amount of chemical in liver intracellular         | ug     | http://purl.obolibrary.org/obo/PBPKO_06067 |
 | APlasma                        | amount of chemical in plasma                      | ug     | http://purl.obolibrary.org/obo/PBPKO_00502 |
-| AKidney_proximal_tubule_tissue | amount of chemical in kidney tubule tissue        | ug     | http://purl.obolibrary.org/obo/PBPKO_00498 |
-| AKidney_proximal_tubule_lumen  | amount of chemical in kidney tubule lumen         | ug     | http://purl.obolibrary.org/obo/PBPKO_00498 |
-| AKidney_rest_tissue            | amount of chemical in rest kidney tissue          | ug     | http://purl.obolibrary.org/obo/PBPKO_00498 |
-| AKidney_rest_lumen             | amount of chemical in rest kidney lumen           | ug     | http://purl.obolibrary.org/obo/PBPKO_00498 |
+| AKidney_proximal_tubule_tissue | amount of chemical in kidney tubule tissue        | ug     | http://purl.obolibrary.org/obo/PBPKO_06065 |
+| AKidney_proximal_tubule_lumen  | amount of chemical in kidney tubule lumen         | ug     | http://purl.obolibrary.org/obo/PBPKO_06066 |
+| AKidney_rest_tissue            | amount of chemical in rest kidney tissue          | ug     | http://purl.obolibrary.org/obo/PBPKO_06063 |
+| AKidney_rest_lumen             | amount of chemical in rest kidney lumen           | ug     | http://purl.obolibrary.org/obo/PBPKO_06064 |
 | AAdipose                       | amount of chemical in adipose                     | ug     | http://purl.obolibrary.org/obo/PBPKO_00550 |
 | ARest                          | amount of chemical in rest-of-body                | ug     | http://purl.obolibrary.org/obo/PBPKO_00501 |
 | AFeces                         | cumulative amount of chemical in feces            | ug     | http://purl.obolibrary.org/obo/PBPKO_00273 |
