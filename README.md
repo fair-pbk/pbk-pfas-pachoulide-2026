@@ -1,4 +1,4 @@
-# FAIR reimplementation of PFAS PBK model of Pachoulide et al. (2026)
+# FAIR reimplementation of the PFAS PBK model of Pachoulide et al. (2026)
 
 [![Validate](https://img.shields.io/github/actions/workflow/status/fair-pbk/pbk-pfas-pachoulide-2026/validate.yml?label=validate)](https://github.com/fair-pbk/pbk-pfas-pachoulide-2026/actions/workflows/validate.yml)
 
